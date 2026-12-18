@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="164" viewBox="0 0 1100 164" role="img" aria-labelledby="title">
+  <title id="title">LLM 面试手记 · 22 道面试题，10 篇工程笔记，30 项练习。Python 51.3%，JavaScript 48.7%。</title>
+  <rect x="1" y="1" width="1098" height="162" rx="16" fill="#142941"/>
+  <path stroke="#3a506c" d="M196 45v74 M390 45v74 M584 38v88"/>
+  <g font-family="Inter, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+    <g font-size="52" font-weight="700" text-anchor="middle" fill="#f5f9ff">
+      <text x="98" y="82">22</text><text x="293" y="82">10</text><text x="487" y="82">30</text>
+    </g>
+    <g font-size="21" text-anchor="middle" fill="#c1d8f3">
+      <text x="98" y="120">面试题</text><text x="293" y="120">工程笔记</text><text x="487" y="120">配套练习</text>
+    </g>
+    <g font-size="22" fill="#f6f8ff">
+      <circle cx="647" cy="61" r="7" fill="#83c6ff"/><text x="666" y="68">Python  51.3%</text>
+      <circle cx="855" cy="61" r="7" fill="#ffc383"/><text x="874" y="68">JavaScript  48.7%</text>
+    </g>
+    <path stroke="#83c6ff" stroke-width="16" stroke-linecap="round" d="M648 103H830"/>
+    <path stroke="#ffc383" stroke-width="16" stroke-linecap="round" d="M874 103H1036"/>
+    <path stroke="#83c6ff" stroke-width="16" d="M830 103H845"/>
+    <path stroke="#ffc383" stroke-width="16" d="M874 103H851"/>
+  </g>
+</svg>
