@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="288" viewBox="0 0 1200 288" role="img" aria-labelledby="title desc">
+  <title id="title">xy-li902 · LLM Applications &amp; Agent Engineering</title>
+  <desc id="desc">An amber sun above blue mountain ridges, with a constellation crossing the sky.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1=".8" x2="1" y2=".1">
+      <stop stop-color="#101e39"/><stop offset=".42" stop-color="#23436b"/><stop offset=".78" stop-color="#5885b4"/><stop offset="1" stop-color="#93bade"/>
+    </linearGradient>
+    <radialGradient id="dawn" cx=".78" cy=".67" r=".42" gradientTransform="translate(0 -0.77) scale(1 2.15)">
+      <stop stop-color="#ffd5a1"/><stop offset=".22" stop-color="#ffbc91" stop-opacity=".78"/><stop offset=".56" stop-color="#d8aab2" stop-opacity=".36"/><stop offset="1" stop-color="#859fc9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#fff8cc"/><stop offset="1" stop-color="#ffae68"/>
+    </linearGradient>
+    <linearGradient id="near">
+      <stop stop-color="#132542"/><stop offset=".62" stop-color="#23426a"/><stop offset="1" stop-color="#112745"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1200" height="288" rx="18"/></clipPath>
+    <path id="spark" d="M0-7 Q.8-.8 6 0 Q.8.8 0 7 Q-.8.8-6 0 Q-.8-.8 0-7Z"/>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#sky)" d="M0 0H1200V288H0Z"/>
+    <path fill="url(#dawn)" d="M0 0H1200V288H0Z"/>
+    <g fill="none" stroke="#ffe2bd">
+      <circle cx="939" cy="164" r="114" opacity=".27"/>
+      <circle cx="939" cy="164" r="153" opacity=".18"/>
+      <path d="M572 254 Q790 39 1166 26" stroke-dasharray="3 7" opacity=".62"/>
+    </g>
+    <circle cx="939" cy="164" r="68" fill="url(#sun)"/>
+    <g fill="#ffebc8" opacity=".6">
+      <path d="M777 158l50-4 86 1-75 4zM950 132l98-5 27 2 32-1-56 4zM852 175l145-1 40 2-67 1z"/>
+    </g>
+    <g fill="#fff5d9">
+      <circle cx="804" cy="109.7" r="3.6"/><circle cx="1008" cy="42.7" r="2.9"/>
+      <circle cx="522" cy="54" r="1.7"/><circle cx="710" cy="30" r="1.3"/><circle cx="620" cy="140" r="1.8"/>
+      <circle cx="765" cy="68" r="1.4"/><circle cx="1092" cy="90" r="1.2"/><circle cx="1154" cy="69" r="2"/>
+      <circle cx="394" cy="78" r="1.2"/><circle cx="419" cy="46" r="1.3"/><circle cx="676" cy="117" r="1.2"/>
+      <use href="#spark" x="661" y="67"/><use href="#spark" x="1080" y="65"/>
+    </g>
+    <path fill="#798bb1" d="M509 266L609 199 656 207 746 160 801 181 840 167 874 180 916 195 990 163 1025 168 1087 138 1115 141 1200 107V288H509Z"/>
+    <path fill="#546f98" d="M458 269L635 230 728 188 781 199 811 188 910 222 957 214 1034 178 1083 183 1131 154 1200 177V288H458Z"/>
+    <path fill="#39577e" d="M0 232L88 254 209 246 307 266 398 245 481 251 601 220 669 231 759 209 826 233 864 235 927 249 1043 204 1099 195 1200 143V288H0Z"/>
+    <path fill="url(#near)" d="M0 218L113 258 185 251 283 271 388 261 462 266 603 249 667 259 744 245 842 266 931 259 1036 234 1109 227 1200 192V288H0Z"/>
+    <path fill="#111f38" opacity=".85" d="M0 252L157 282 312 285 460 275 565 288H0ZM793 288L952 274 1020 259 1093 255 1200 225V288Z"/>
+    <g font-family="Inter, 'Segoe UI', Arial, sans-serif">
+      <text x="68" y="140" font-size="87" font-weight="700" letter-spacing="-3.5" fill="#fff">xy-li902</text>
+      <text x="72" y="196" font-size="26" font-weight="500" letter-spacing=".45" fill="#deedff">LLM Applications <tspan fill="#ffc58b">/</tspan> Agent Engineering</text>
+    </g>
+  </g>
+</svg>
